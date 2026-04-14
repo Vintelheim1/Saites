@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #e6e8e6;
+    color: #191919;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #fff;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #191919;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3a6ea5;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: #ccc;
+    text-align: center;
+    padding: 80px 20px;
+    background-image: url("https://corporate.lacoste.com/app/uploads/2024/10/2024_10_18_Deborah_Farnault_Lacoste_Le_Marais_DSC9345.jpg");
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+
+    color: white;
+    position: relative;
+    color: white;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero * {
+    position: relative;
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #3a6ea5;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #553a41;
+}
+
+.products {
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.img {
+    height: 100px;
+    background: #ccc;
+    margin-bottom: 10px;
+}
+
+.old {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.search input {
+    flex: 1;
+    padding: 10px;
+}
+
+.search button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+footer {
+    background: #125503;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.img {
+    height: 150px;      
+    overflow: hidden;
+}
+
+.img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+img {
+    max-width: 100%;
+}
+
+.belt-card .img img {
+    object-position: center top;
+}
+
+.card:nth-child(2) .img img {
+    object-position: 100% 90%;
+}
